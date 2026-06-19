@@ -1,0 +1,20 @@
+# Project Dependencies
+# Rule-Based AI Chatbot - Web Application
+
+# Core Dependencies:
+Flask==2.3.3                   # Web framework for Python
+Werkzeug==2.3.7                # WSGI utility library for Flask
+
+# Optional Development Dependencies:
+# Uncomment these if you plan to extend the project
+
+# pytest==7.0.0                # For unit testing
+# black==22.0.0                # For code formatting
+# pylint==2.12.0               # For code linting
+# gunicorn==21.2.0             # Production server
+
+# Installation:
+# pip install -r requirements.txt
+
+# For development (with optional deps):
+# pip install -r requirements-dev.txt
